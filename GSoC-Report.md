@@ -9,4 +9,9 @@ Hi, this wiki page lists down all my contributions to Boost uBLAS as part of my 
 6. median, with axis support. Commits - [962b6e9](https://github.com/BoostGSoC18/ublas-stats/commit/962b6e9dc1a9581ad4b6ca4dd24ca73853a88495)
 7. variance, with axis support. Commits - [dcb664e](https://github.com/BoostGSoC18/ublas-stats/commit/dcb664e452c89badc9bf9e50ece3c03e58322fee)
 8. vector and matrix covariance. Commits - [fc1a290](https://github.com/BoostGSoC18/ublas-stats/commit/fc1a2901f9ef421a2875d035ccfdff63505e8981), [a8a722d](https://github.com/BoostGSoC18/ublas-stats/commit/a8a722d8b617527549f13692c543708ead462e2d)
-9. Tests. Commits - [390eb3c](https://github.com/BoostGSoC18/ublas-stats/commit/390eb3c770263b9a4491b3ccd5f9e514766b15c0), [c6ee3fc](https://github.com/BoostGSoC18/ublas-stats/commit/c6ee3fc10104932dfcf99ec297ff36d164fff591), [e0b80a4](https://github.com/BoostGSoC18/ublas-stats/commit/e0b80a460b2256e20746d1741f2471e02411514c)
+9. Tests. Commits - [390eb3c](https://github.com/BoostGSoC18/ublas-stats/commit/390eb3c770263b9a4491b3ccd5f9e514766b15c0), [c6ee3fc](https://github.com/BoostGSoC18/ublas-stats/commit/c6ee3fc10104932dfcf99ec297ff36d164fff591)
+
+### Histogram
+* Prototype and implementation with fixed number of bin-edges. Commits - [74479b1](https://github.com/BoostGSoC18/ublas-stats/commit/74479b1437068a2c0eb31064e133921ef0ab3d38), [9cd0afd](https://github.com/BoostGSoC18/ublas-stats/commit/9cd0afdc0eea714190205022261401c92233a5c4)
+* Support for custom bin-edges. Commits - [9760c42](https://github.com/BoostGSoC18/ublas-stats/commit/9760c421e2462f87d377d4758e8a85631766cd99)
+* Add tests, remove bugs. Commits - [2119007](https://github.com/BoostGSoC18/ublas-stats/commit/2119007df245c525bd62142c58d91bcc66f60cf5), [e0b80a4](https://github.com/BoostGSoC18/ublas-stats/commit/e0b80a460b2256e20746d1741f2471e02411514c)
